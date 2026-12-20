@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SimpleWhileProgram/SimpleWhileProgram.vcxproj" Id="794d20f3-c10f-45f4-921e-453a7470c2aa" />
+</Solution>

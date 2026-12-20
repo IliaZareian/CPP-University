@@ -1,0 +1,4 @@
+﻿  SimpleWhileProgram.cpp
+C:\Users\zarei\Desktop\Coding\University\SimpleWhileProgram\SimpleWhileProgram\SimpleWhileProgram.cpp(6,7): warning C4215: nonstandard extension used: long float
+C:\Users\zarei\Desktop\Coding\University\SimpleWhileProgram\SimpleWhileProgram\SimpleWhileProgram.cpp(8,7): warning C4215: nonstandard extension used: long float
+  SimpleWhileProgram.vcxproj -> C:\Users\zarei\Desktop\Coding\University\SimpleWhileProgram\x64\Debug\SimpleWhileProgram.exe
